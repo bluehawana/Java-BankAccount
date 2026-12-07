@@ -1,36 +1,26 @@
-# Projekt - The Vault
+# The Vault: bank account console app
 
-## Beskrivning
+A Java console application that manages bank accounts: create and delete accounts, deposit, withdraw and show balances. Built as a course assignment (Java OOP exercise, 2023).
 
-Ge en kort beskrivning av ditt projekt och förklara vad det gör och dess syfte. Denna sektion bör ge potentiella användare en klar förståelse för projektets huvudfunktioner.
+## Features
 
-## Förutsättningar
+- `BaseAccount` with balance, deposit and withdrawal; negative amounts are rejected.
+- `SalaryAccount` extends `BaseAccount`.
+- `CreditAccount` extends `BaseAccount` with a 5,000 credit limit; deposits pay off used credit before the balance grows.
+- `Bank` and `Main` provide a Swedish-language text menu.
 
-List alla förutsättningar eller krav som användare måste ha installerade på sina system innan de kör ditt projekt. Till exempel:
+## Tech stack
 
-- Java Development Kit (OpenJDK) 17 LTS
-- Maven (för att bygga och köra projektet)
+Java 17, Maven.
 
-## Installation
+## How to run
 
-Ge instruktioner om hur man installerar ditt projekt på användarens system. Detta kan inkludera steg som:
+```bash
+mvn compile exec:java -Dexec.mainClass=se.dsve.Main
+```
 
-1. Klona projektet: `git clone https://something`
-2. Byt till projektkatalogen: `cd mapp`
-3. Bygg projektet: `mvn clean install`
+Or open the project in an IDE and run `se.dsve.Main`.
 
-## Användning
+## Notes
 
-Förklara hur man använder projektet efter att det har installerats framgångsrikt. Inkludera exempel och detaljer om hur användare kan interagera med programmet. Om det är ett bibliotek, förklara hur man integrerar det i deras egna projekt.
-
-## Testning
-
-Ange att projektet innehåller enhetstester med JUnit Jupiter. Förklara hur man kör testerna, inklusive eventuella Maven-kommandon eller integreringar i utvecklingsmiljön för testning.
-
-## Bidrag
-
-Om du vill uppmuntra bidrag från samhället, ge riktlinjer för hur andra kan bidra till projektet. Inkludera information om pull requests, kodstil och andra relevanta detaljer.
-
-## Licens
-
-Ange licensen under vilken du släpper ditt projekt. Detta kan vara viktigt för användare som vill veta användningsvillkoren och distributionen för din kod.
+The assignment brief and requirements are in [documentation/](documentation/) and [ProjectSubmission.md](ProjectSubmission.md) (Swedish). The starter code was provided by the course.
